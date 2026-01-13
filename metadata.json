@@ -1,0 +1,8 @@
+{
+  "name": "AnyConnect Pro - Remote Management Suite",
+  "description": "A high-performance remote desktop management console designed for technicians. Features low-latency streaming simulation, AI-powered diagnostic tools, and detailed system architecture documentation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
